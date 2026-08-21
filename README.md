@@ -62,4 +62,4 @@ Features
   
 
 ## 📱 Download 
-**Google Play:** [Download LazyStack](https://play.google.com/store/apps/details?id=com.devmint.lazystack.xyzwps)
+**Google Play:** [Download LazyStack](https://play.google.com/store/apps/details?id=com.devmint.lazystack.xvwzps&pcampaignid=web_share)
