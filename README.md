@@ -1,6 +1,6 @@
 # lazystack
 
-Lazy Reader Release hybrid AI-assisted reading app with TTS, Focus Mode, and smart word lookup.
+LazyStack Reader Release hybrid AI-assisted reading app with TTS, Focus Mode, and smart word lookup.
 
 Lazy Reader is a hybrid of on device and online ai-model assisted reading application designed for books, PDFs, essays, research papers, and long-form articles. Instead of simply displaying pages, it transforms documents into a cleaner, more readable experience while providing intelligent reading and listening tools.
 
@@ -59,11 +59,8 @@ Features
 - Dark mode support.
 - Minimal distraction interface.
 - Optimized for books, essays, philosophy, literature, and research material.
+  
 
-Download
+## 📱 Download
 
-Download the latest APK from the Releases section.
-
-Current Version
-
-v1.0
+[![Get it on Google Play] https://play.google.com/store/apps/details?id=com.devmint.lazystack.xvwzps
