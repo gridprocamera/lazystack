@@ -61,6 +61,5 @@ Features
 - Optimized for books, essays, philosophy, literature, and research material.
   
 
-## 📱 Download
-
-[![Get it on Google Play] https://play.google.com/store/apps/details?id=com.devmint.lazystack.xvwzps
+## 📱 Download 
+**Google Play:** [Download LazyStack](https://play.google.com/store/apps/details?id=com.devmint.lazystack.xyzwps)
